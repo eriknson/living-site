@@ -5,6 +5,8 @@
  * - Code blocks with CSS variable styling and syntax highlighting
  * - Tweet embeds with blockquote structure
  * - Images with figure and rounded-lg classes
+ * - Films and light/dark pictures from <media> lines
+ * - Quotes, with each line on its own
  * - Links with target="_blank" rel="noopener noreferrer"
  * - Proper escaping and formatting
  */
@@ -87,6 +89,34 @@ function renderTweetEmbed(url: string): string {
  */
 function renderImage(src: string, alt: string): string {
   return `<figure class="my-8"><img src="${src}" alt="${alt}" class="w-full rounded-lg" /></figure>`;
+}
+
+/**
+ * Render a <media> line: a picture, or a film if src ends in .mp4. A film's
+ * first frame is next to it as name.webp, and with dark="true" there's also a
+ * name-dark version of each file. PostContent plays the films.
+ */
+function renderMedia(attributes: string, caption: string, isFirst: boolean): string {
+  const attr = (name: string) =>
+    attributes.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1] ?? '';
+  const inDark = (path: string) =>
+    attr('dark') ? path.replace(/(\.\w+)$/, '-dark$1') : path;
+
+  const src = attr('src');
+  const still = src.replace(/\.mp4$/, '.webp');
+  const [width, height] = attr('size').split('x');
+  const size = `width="${width}" height="${height}"`;
+  const loading = isFirst ? 'fetchpriority="high"' : 'loading="lazy"';
+
+  const picture = `<picture><source media="(prefers-color-scheme: dark)" srcset="${inDark(still)}" /><img src="${still}" alt="${attr('alt')}" ${size} ${loading} decoding="async" class="w-full rounded-lg" /></picture>`;
+  const film = src.endsWith('.mp4')
+    ? `<video data-light="${src}" data-dark="${inDark(src)}" ${size} muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" class="absolute inset-0 w-full rounded-lg"></video>`
+    : '';
+  const figcaption = caption
+    ? `<figcaption class="text-sm text-tertiary text-center">${renderInline(caption)}</figcaption>`
+    : '';
+
+  return `<figure class="relative my-8">${picture}${film}${figcaption}</figure>`;
 }
 
 /**
@@ -263,6 +293,25 @@ export function markdownToHtml(markdown: string, images?: { position: string; sr
     if (tweetMatch) {
       htmlParts.push(renderTweetEmbed(tweetMatch[1].trim()));
       i++;
+      continue;
+    }
+    
+    // Film or light/dark picture
+    const mediaMatch = line.match(/^<media ([^>]*)>(.*?)<\/media>$/);
+    if (mediaMatch) {
+      htmlParts.push(renderMedia(mediaMatch[1], mediaMatch[2], htmlParts.length === 0));
+      i++;
+      continue;
+    }
+    
+    // Quote
+    if (line.startsWith('> ')) {
+      const quoteLines: string[] = [];
+      while (i < lines.length && lines[i].startsWith('> ')) {
+        quoteLines.push(renderInline(lines[i].slice(2).trim()));
+        i++;
+      }
+      htmlParts.push(`<blockquote><p>${quoteLines.join('<br />')}</p></blockquote>`);
       continue;
     }
     

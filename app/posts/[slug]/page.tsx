@@ -20,7 +20,8 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return { title: "Post not found" };
 
-  const description = post.content.replace(/<[^>]*>/g, "").slice(0, 160);
+  const description =
+    post.description ?? post.content.replace(/<[^>]*>/g, "").slice(0, 160);
   const formattedDate = new Date(post.publishedAt).toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",

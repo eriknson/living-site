@@ -16,6 +16,7 @@ export type PostMeta = {
 };
 
 export type Post = PostMeta & {
+  description?: string;
   content: string;
   contentHtml: string;
   notionPageId?: string | null;
@@ -76,6 +77,7 @@ export function getPost(slug: string): Post | null {
     publishedAt: data.publishedAt || new Date().toISOString().split("T")[0],
     readTime,
     status: data.status || "draft",
+    description: data.description,
     content,
     contentHtml,
     notionPageId: data.notionPageId || null,
