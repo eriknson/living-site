@@ -18,7 +18,7 @@ In between, [Playboy asked Steve Jobs](https://archive.org/details/jobs-playboy/
 
 And here we are, 41 years later, sending + reading walls of text back and forth to agents, attempting to *linguistically* describe how to fix slides, edit images, center divs, do research, and create what we want.
 
-For most of the mouse’s life, the computer knew exactly where you were pointing and had no idea what you meant, so a click did whatever the button under it did á la CRUD.
+For most of the mouse’s life, the computer knew exactly where you were pointing and had no idea what you meant, so a click did whatever the button under it did à la CRUD.
 
 Then, with AI, computers learned to read, and everybody went back to typing. It made sense; words scale and *work* for describing almost anything, and if it isn’t clear what you mean, the computer can ask. 
 
@@ -98,7 +98,7 @@ So instead of Temu versions of every app inside the chat, the agent comes closer
 
 <media src="/posts/dear-computer/map.mp4" size="1080x1080" dark="true" alt="A map of Stockholm. The pointer draws a box around five restaurants on Södermalm, and the message is: Dinner for four in here? The message box opens into a small chat, where Grok Bot answers: Gullregn has a table outside at 7:30. Shall I book it? Then the pointer goes to Gullregn on the map, and its card opens, with a photo of the tables outside."></media>
 
-The context comes from the native AX tree (the same layer screen readers and e.g. VoiceOver uses), so the agent knows what you’re pointing at + can see it. 
+The context comes from the native AX tree (the same layer screen readers like VoiceOver use), so the agent knows what you’re pointing at + can see it. 
 
 Pointing then works as a key to the rest of the context. An agent with access to your mail, chats, docs, and code can look up everything that’s known about it, so none of that has to be typed.
 
@@ -111,8 +111,6 @@ Not having to point with words makes intents cheaper to express. Words are still
 It goes the other way, too. From inside a chat box, a response usually can’t point at anything, so it starts with directions to something you’re already looking at (or a copy of it). Next to the thing itself, the answer can just be the answer.
 
 <media src="/posts/dear-computer/calendar.mp4" size="1080x1080" dark="true" alt="The pointer stops on “Jam with Emerson” in a calendar, and the message typed next to it is: Export + share my latest demos. The message box folds back into Grok Bot, and the pointer goes straight on to “Drinks with Ryo”, with the message: Let’s go somewhere new."></media>
-
-Not having to *verbally point* makes intents cheaper to express. Words are still needed, for what should happen and why. But messages get a lot shorter when they don't have to explain *where* the subject is.
 
 <media src="/posts/dear-computer/lamp.mp4" size="1080x1080" dark="true" alt="A pointer with the blue Grok Bot next to it is on a rose PH 5 lamp by Louis Poulsen, and a small label says: Safari, PH 5. After a click, the label grows into a message box, and the message is: Right for my table? The box opens into a small chat over the lamp, where Grok Bot answers: Yes. It’s 50 cm wide, and your table is 120. Then it’s the label again."></media>
 
