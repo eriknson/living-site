@@ -6,8 +6,6 @@ status: "published"
 description: "They showed us the mouse in 1968 and in 2022, we all went back to typing. In between, Playboy asked Steve Jobs “Why the mouse?”"
 ---
 
-<media src="/posts/dear-computer/cover.webp" size="1200x480" alt="A white shirt on a blue background, with a coffee stain on the chest. A black pointer is on the stain and pulls the fabric together."></media>
-
 They showed us the mouse in 1968 and in 2022, we all went back to typing.
 
 In between, [Playboy asked Steve Jobs](https://archive.org/details/jobs-playboy/page/n1/mode/2up)
