@@ -47,11 +47,11 @@ Intent resolution is how precise and detailed an intent is defined, i.e. how acc
 
 Basically, how little an agent has to guess and ask.
 
-<media src="/posts/dear-computer/teapot.webp" size="1184x666" dark="true" alt="Three gray shapes in a row, with “intent resolution” as the title and an arrow below them. Above “message”, there’s a cut stone with a few flat facets, and it could be anything. Above “+ context”, the facets have a rough spout and a handle, and you start to see a teapot. Above “+ point”, it’s smooth and shaded, with a lid, and it’s clearly a teapot."></media>
+<media src="/posts/dear-computer/teapot-large.webp" size="1184x666" dark="true" alt="Three gray shapes in a row, with “intent resolution” as the title and an arrow below them. Above “message”, there’s a cut stone with a few flat facets, and it could be anything. Above “+ context”, the facets have a rough spout and a handle, and you start to see a teapot. Above “+ point”, it’s smooth and shaded, with a lid, and it’s clearly a teapot."></media>
 
 A prompt can be broken down into three parts: the message, the context, and the point. A chat box only asks for one (sometimes two) of them.
 
-<media src="/posts/dear-computer/prompt.webp" size="1184x666" dark="true" alt="Three tiles side by side, with “prompt” above all of them. Your message is empty, except for a “foo”. Your context has stripes, with “bar” in the middle and the blue Grok Bot in the corner. Your point has dots, with a “y” in the middle and the blue pointer in the corner."></media>
+<media src="/posts/dear-computer/prompt-large.webp" size="1184x666" dark="true" alt="Three tiles side by side, with “prompt” above all of them. Your message is empty, except for a “foo”. Your context has stripes, with “bar” in the middle and the blue Grok Bot in the corner. Your point has dots, with a “y” in the middle and the blue pointer in the corner."></media>
 
 On its own, a short message is often underspecified, i.e. it fits a whole set of possible intents.
 
@@ -61,7 +61,7 @@ The point settles the referent, i.e. which thing you mean. Words like “this”
 
 Information theory measures what’s still open as [entropy](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf), i.e. the uncertainty about what you mean, in bits. Every bit of information halves the number of possible intents. The more of them are left, the more an agent has to sample (guess) or ask.
 
-<media src="/posts/dear-computer/curve.webp" size="1184x666" dark="true" alt="A curve that rises from left to right, with “intent resolution” on the vertical axis. The area below it has three layers: a low empty one for the message, a striped one for the context, and a dotted one for the point at the top. A scale next to it goes from vague at the bottom to precise at the top."></media>
+<media src="/posts/dear-computer/curve-large.webp" size="1184x666" dark="true" alt="A curve that rises from left to right, with “intent resolution” on the vertical axis. The area below it has three layers: a low empty one for the message, a striped one for the context, and a dotted one for the point at the top. A scale next to it goes from vague at the bottom to precise at the top."></media>
 
 Words alone can theoretically carry all of those bits, but then you have to type or voice it all out. A better model doesn’t fix that, without just converging to the norm, because what’s missing isn’t in the prompt.
 
@@ -69,7 +69,7 @@ It takes both context and a point to resolve the ambiguity. With only context, i
 
 High intent resolution shrinks the distance between what you *see, mean, and want* to what the agent understands and creates.
 
-<media src="/posts/dear-computer/cloth.mp4" size="1184x666" dark="true" alt="A sheet drawn with thin lines, with point along one side, context along the other, and intent resolution as its height. It rises to one high corner, where both are complete. Small gray shapes cover it: rough cut stones at the low corner, and clearer teapots the higher they are. The blue pointer and the blue Grok Bot travel over the sheet, and a scale from vague to precise follows how high they are."></media>
+<media src="/posts/dear-computer/cloth-large.mp4" size="1184x666" dark="true" alt="A sheet drawn with thin lines, with point along one side, context along the other, and intent resolution as its height. It rises to one high corner, where both are complete. Small gray shapes cover it: rough cut stones at the low corner, and clearer teapots the higher they are. The blue pointer and the blue Grok Bot travel over the sheet, and a scale from vague to precise follows how high they are."></media>
 
 ## In practice
 
