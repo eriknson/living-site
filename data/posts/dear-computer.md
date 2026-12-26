@@ -3,12 +3,12 @@ title: "Dear Computer"
 slug: "dear-computer"
 publishedAt: "2026-12-24"
 status: "published"
-description: "They showed us the mouse in 1968, and in 2022 we all went back to typing. Every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution."
+description: "They showed us the mouse in 1968, and in 2022 we all went back to typing. Almost every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution."
 ---
 
 They showed us the mouse in 1968, and in 2022 we all went back to typing.
 
-Every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution.
+Almost every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution.
 
 In 1985, Playboy asked Steve Jobs: *"Why the mouse?"*
 
@@ -20,7 +20,7 @@ For most of the mouse’s life, the computer knew exactly where you were pointin
 
 <media src="/posts/dear-computer/table-for-two.mp4" size="1080x1080" dark="true" alt="A small label says: Maps, Sturehof. It grows into a message box, and the message is: table for two at 8? The box opens into a small chat, where Grok Bot answers: Booked for 8, by the window. Then it’s the label again."></media>
 
-Then, with AI, computers learned to read, and everybody went back to typing. It made sense; words scale and *work* for describing almost anything, and if it isn’t clear what you mean, the computer can ask. 
+Then, with AI, computers learned to read, so we started writing to them. It made sense; words scale and *work* for describing almost anything, and if it isn’t clear what you mean, the computer can ask. 
 
 So AI *became a chat*, and since then it’s been verbose prompts and messages back and forth: what, how, where, why, a bit more, make no mistakes, no, less, stop.
 
@@ -30,7 +30,7 @@ Long prompts written to make up for agents who (most of the time) can’t see wh
 
 An all in all inefficient way to frame instructions because a lot of (most?) things get lost in translation and are hard to explain with *just words*. 
 
-Which leads us to where we are today, a meta where agents most of the time default and fill the gaps with average (global maximum) decisions, assumptions, and opinions defined by the model (aka slop).
+Which leads us to where we are today, a meta where agents most of the time regress to the mean and fill the gaps with average decisions, assumptions, and opinions defined by the model (aka slop).
 
 > The bottleneck isn’t the models anymore, it’s the interface.
 > — Ryo Lu
@@ -43,7 +43,7 @@ The gap between intent and output is where momentum dies. To describe what you w
 
 Underspecification does not make agents fail; it makes them guess and drift away from *what you really want*.
 
-Intent resolution is how precise and detailed an intent is defined, i.e. how accurately an agent can tell what you mean (from everything else you could have meant).
+Intent resolution is how precisely an intent is defined, i.e. how accurately an agent can tell what you mean (from everything else you could have meant).
 
 Basically, how little an agent has to guess and ask.
 
@@ -75,7 +75,7 @@ High intent resolution shrinks the distance between what you *see, mean, and wan
 
 So far, agents have been locked into windows and chat boxes, while the work + output most of the time was happening somewhere else.
 
-Every AI product defaults to just being a chat convo, despite there being interaction models that can transfer intent at much higher resolution.
+Computers went from filling a room, to the desk, to your pocket. Every new generation step brought them closer to us. Agents should come closer too, all the way to the thing you're looking at.
 
 <media src="/posts/dear-computer/bot-and-cursor.mp4" size="1080x1080" dark="true" alt="A round blue bot flies over to a black pointer and stays next to it, and the pointer turns blue. Then the bot flies back, and the pointer turns black again."></media>
 
@@ -102,7 +102,7 @@ So instead of Temu versions of every app inside the chat, the agent comes closer
 
 <media src="/posts/dear-computer/map.mp4" size="1080x1080" dark="true" alt="A map of Stockholm. The pointer draws a box around five restaurants on Södermalm, and the message is: Dinner for four in here? The message box opens into a small chat, where Grok Bot answers: Gullregn has a table outside at 7:30. Shall I book it? Then the pointer goes to Gullregn on the map, and its card opens, with a photo of the tables outside."></media>
 
-The element selection comes from the native AX tree (the same layer screen readers and e.g. VoiceOver uses), so the agent knows what you’re pointing at + can see it just like you do.
+The element selection comes from the native AX tree (the same layer screen readers, e.g. VoiceOver, uses), so the agent knows what you’re pointing at + can see it just like you do.
 
 <media src="/posts/dear-computer/melon.mp4" size="1080x1080" dark="true" alt="A watermelon with a blue cap on it, next to a basketball in a glass bowl. The pointer selects the watermelon and then the basketball, and the message is: Swap these. The message box opens into a small chat, and the two trade places: the basketball gets the cap, and the watermelon lands in the bowl. Grok Bot answers: Done. Then they trade back."></media>
 
@@ -116,6 +116,8 @@ Not having to point with words makes intents cheaper to express. Words are still
 
 It goes the other way, too. From inside a chat box, a response usually can’t point at anything, so it starts with directions to something you’re already looking at (or a copy of it). Next to the thing itself, the answer can just be the answer.
 
+Typing less was never really the goal. It's that you get to stay with what you're doing, making, shaping.
+
 <media src="/posts/dear-computer/calendar.mp4" size="1080x1080" dark="true" alt="The pointer stops on “Jam with Emerson” in a calendar, and the message typed next to it is: Export + share my latest demos. The message box folds back into Grok Bot, and the pointer goes straight on to “Drinks with Ryo”, with the message: Let’s go somewhere new."></media>
 
 Not having to *verbally point* makes intents cheaper to express. Words are still needed, for what should happen and why. But messages get a lot shorter when they don't have to explain *where* the subject is.
@@ -123,6 +125,8 @@ Not having to *verbally point* makes intents cheaper to express. Words are still
 <media src="/posts/dear-computer/lamp.mp4" size="1080x1080" dark="true" alt="A pointer with the blue Grok Bot next to it is on a rose PH 5 lamp by Louis Poulsen, and a small label says: Safari, PH 5. After a click, the label grows into a message box, and the message is: Right for my table? The box opens into a small chat over the lamp, where Grok Bot answers: Yes. It’s 50 cm wide, and your table is 120. Then it’s the label again."></media>
 
 With your full agent context available anywhere, you can put agents to work with short prompts from where you are without switching apps.
+
+Pointing was one of our first interfaces. Before we had words, we pointed at something, and somebody understood.
 
 <media src="/posts/dear-computer/code.mp4" size="1080x1080" dark="true" alt="A function called fixFooter is selected in some code. The comment above it says: Don’t touch. Nobody knows why this works. In the message box, the bot is switched from Grok Bot to Codebase, and everything blue turns green. The message is: Does anyone still need this? The box opens into a small chat, where Codebase answers: Nobody. The last page that used it came down in March."></media>
 
@@ -135,12 +139,12 @@ For decades, we had the point without the words. Since 2022, we've had the words
 
 The era of exclusively writing + reading long chat messages to give and receive context is coming to an end. What's in front of us changes all the time, so it makes more and more sense to point agents to the same things and let the context on the screen fill in the rest.
 
-The more agents can do on their own, the more human agency comes down to surgical precision. What to make, what great looks like, and which detail is off are still your calls, and they should reach the output exactly as you meant them (with world class tools to do so).
+The more agents can do on their own, the more human agency comes down to surgical precision. What to make, what great looks like, and which detail is off are still your calls, and they should reach the output exactly as you meant them.
 
-We're still early, and none of this is meant as a final answer. A lot (if not most) of it will change as we keep building and learn from how people use it.
+We're still early, and none of this is meant as a final answer. A lot (if not most) of it will change as we keep building and learning from how people use it.
 
 At SpaceXSI, we train the models, build the inference, and design the products all the way down to the cursor.
 
-If this sounds exciting, we'd love to [hear from you](https://spacex.com/careers).
+If this sounds exciting, we'd love to [hear from you](https://www.spacex.com/careers/jobs?programs=SpaceXSI).
 
-<media src="/posts/dear-computer/logo.mp4" size="1080x1080" dark="true" alt="The Cursor logo, a pointer inside a box. The box grows until it fills the whole picture and only the pointer is left, and then it closes around the pointer again.">The views here are my own.</media>
+<media src="/posts/dear-computer/logo.mp4" size="1080x1080" dark="true" alt="The Cursor logo, a pointer inside a box. The box grows until it fills the whole picture and only the pointer is left, and then it closes around the pointer again."></media>
