@@ -39,7 +39,7 @@ Which leads us to where we are today, a meta where agents most of the time regre
 
 So now we have the opposite problem. The computer finally understands words, but has no idea where you’re pointing.
 
-The gap between intent and output is where momentum dies. To describe what you want with *just words* is generally not surgical, precise, and efficient enough to create something great. 
+The gap between intent and output is where momentum dies. To describe what you want by typing or rambling into a mic is generally not surgical, precise, and efficient enough to create something great. 
 
 Underspecification does not make agents fail; it makes them guess and drift away from *what you really want*.
 
@@ -116,15 +116,13 @@ Not having to point with words makes intents cheaper to express. Words are still
 
 It goes the other way, too. From inside a chat box, a response usually can’t point at anything, so it starts with directions to something you’re already looking at (or a copy of it). Next to the thing itself, the answer can just be the answer.
 
-Typing less was never really the goal. It's that you get to stay with what you're doing, making, shaping.
+Typing less was never really the goal. The goal is to stay with what you're doing, making, shaping.
 
 <media src="/posts/dear-computer/calendar.mp4" size="1080x1080" dark="true" alt="The pointer stops on “Jam with Emerson” in a calendar, and the message typed next to it is: Export + share my latest demos. The message box folds back into Grok Bot, and the pointer goes straight on to “Drinks with Ryo”, with the message: Let’s go somewhere new."></media>
 
 Not having to *verbally point* makes intents cheaper to express. Words are still needed, for what should happen and why. But messages get a lot shorter when they don't have to explain *where* the subject is.
 
 <media src="/posts/dear-computer/lamp.mp4" size="1080x1080" dark="true" alt="A pointer with the blue Grok Bot next to it is on a rose PH 5 lamp by Louis Poulsen, and a small label says: Safari, PH 5. After a click, the label grows into a message box, and the message is: Right for my table? The box opens into a small chat over the lamp, where Grok Bot answers: Yes. It’s 50 cm wide, and your table is 120. Then it’s the label again."></media>
-
-With your full agent context available anywhere, you can put agents to work with short prompts from where you are without switching apps.
 
 Pointing was one of our first interfaces. Before we had words, we pointed at something, and somebody understood.
 
