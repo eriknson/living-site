@@ -75,7 +75,7 @@ High intent resolution shrinks the distance between what you *see, mean, and wan
 
 So far, agents have been locked into windows and chat boxes, while the work + output most of the time was happening somewhere else.
 
-Computers went from filling a room, to the desk, to your pocket. Every new generation step brought them closer to us. Agents should come closer too, all the way to the thing you're looking at.
+Computers went from filling a room, to the desk, to your pocket. Every new generation brought them closer to us. Agents should come closer too, all the way to the thing you're looking at.
 
 <media src="/posts/dear-computer/bot-and-cursor.mp4" size="1080x1080" dark="true" alt="A round blue bot flies over to a black pointer and stays next to it, and the pointer turns blue. Then the bot flies back, and the pointer turns black again."></media>
 
@@ -102,7 +102,7 @@ So instead of Temu versions of every app inside the chat, the agent comes closer
 
 <media src="/posts/dear-computer/map.mp4" size="1080x1080" dark="true" alt="A map of Stockholm. The pointer draws a box around five restaurants on Södermalm, and the message is: Dinner for four in here? The message box opens into a small chat, where Grok Bot answers: Gullregn has a table outside at 7:30. Shall I book it? Then the pointer goes to Gullregn on the map, and its card opens, with a photo of the tables outside."></media>
 
-The element selection comes from the native AX tree (the same layer screen readers, e.g. VoiceOver, uses), so the agent knows what you’re pointing at + can see it just like you do.
+The element selection comes from the native AX tree (the same layer screen readers, e.g. VoiceOver, use), so the agent knows what you’re pointing at + can see it just like you do.
 
 <media src="/posts/dear-computer/melon.mp4" size="1080x1080" dark="true" alt="A watermelon with a blue cap on it, next to a basketball in a glass bowl. The pointer selects the watermelon and then the basketball, and the message is: Swap these. The message box opens into a small chat, and the two trade places: the basketball gets the cap, and the watermelon lands in the bowl. Grok Bot answers: Done. Then they trade back."></media>
 
