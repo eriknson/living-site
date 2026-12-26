@@ -10,7 +10,7 @@ They showed us the mouse in 1968, and in 2022 we all went back to typing.
 
 Every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution.
 
-In 1985, [Playboy asked Steve Jobs](https://archive.org/details/jobs-playboy/page/n1/mode/2up): *"Why the mouse?"*
+In 1985, Playboy asked Steve Jobs: *"Why the mouse?"*
 
 <media src="/posts/dear-computer/jobs-quote.webp" size="1184x666" alt="Two clippings from Playboy’s 1985 interview with Steve Jobs. In the text, Playboy asks: Why the mouse? Jobs answers: If I want to tell you there is a spot on your shirt, I’m not going to do it linguistically: “There’s a spot on your shirt 14 centimeters down from the collar and three centimeters to the left of your button.” If you have a spot, “There!” (he points), I’ll point to it. Next to it is a black-and-white photo of a young Jobs in a bow tie and suspenders, by Baron Wolman."></media>
 
@@ -55,11 +55,11 @@ A prompt can be broken down into three parts: the message, the context, and the 
 
 On its own, a short message is often underspecified, i.e. it fits a whole set of possible intents.
 
-Context rules out the ones that don’t fit. It starts with what linguists call [common ground](https://web.stanford.edu/~clark/1990s/Clark.Brennan.91.pdf), i.e. everything you both know, and know that the other one knows. It’s why people who know each other well get away with terrible prompts. “Did she?” “Same place?” “The usual.” Between them, it’s a bit of an efficient hive mind.
+Context rules out the ones that don’t fit. It starts with what linguists call common ground, i.e. everything you both know, and know that the other one knows. It’s why people who know each other well get away with terrible prompts. “Did she?” “Same place?” “The usual.” Between them, it’s a bit of an efficient hive mind.
 
-The point settles the referent, i.e. which thing you mean. Words like “this” and “there” are [deictic](https://arxiv.org/abs/1912.06449), i.e. they’re only complete with a point.
+The point settles the referent, i.e. which thing you mean. Words like “this” and “there” are deictic, i.e. they’re only complete with a point.
 
-Information theory measures what’s still open as [entropy](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf), i.e. the uncertainty about what you mean, in bits. Every bit of information halves the number of possible intents. The more of them are left, the more an agent has to sample (guess) or ask.
+Information theory measures what’s still open as entropy, i.e. the uncertainty about what you mean, in bits. Every bit of information halves the number of possible intents. The more of them are left, the more an agent has to sample (guess) or ask.
 
 <media src="/posts/dear-computer/curve-inter.webp" size="1184x666" dark="true" alt="A curve that rises from left to right, with “intent resolution” on the vertical axis. The area below it has three layers: a low empty one for the message, a striped one for the context, and a dotted one for the point at the top. A scale next to it goes from vague at the bottom to precise at the top."></media>
 
@@ -79,7 +79,7 @@ Every AI product defaults to just being a chat convo, despite there being intera
 
 <media src="/posts/dear-computer/bot-and-cursor.mp4" size="1080x1080" dark="true" alt="A round blue bot flies over to a black pointer and stays next to it, and the pointer turns blue. Then the bot flies back, and the pointer turns black again."></media>
 
-Having the thing you are working on in front of both of you is called [physical co-presence](https://web.stanford.edu/~clark/1980s/Clark,%20H.H.%20_%20Marshall,%20C.%20_Definite%20reference%20and%20mutual%20knowledge_%201981.pdf), and it’s the strongest evidence of common ground that people have. 
+Having the thing you are working on in front of both of you is called physical co-presence, and it’s the strongest evidence of common ground that people have. 
 
 On a computer, the closest you get to that is the cursor, so that’s where the agent should be.
 
