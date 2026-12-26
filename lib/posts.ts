@@ -17,6 +17,8 @@ export type PostMeta = {
 
 export type Post = PostMeta & {
   description?: string;
+  /** Link preview picture, 1200x630. Without one, the preview is generated. */
+  previewImage?: { url: string; alt: string };
   content: string;
   contentHtml: string;
   notionPageId?: string | null;
@@ -78,6 +80,7 @@ export function getPost(slug: string): Post | null {
     readTime,
     status: data.status || "draft",
     description: data.description,
+    previewImage: data.previewImage,
     content,
     contentHtml,
     notionPageId: data.notionPageId || null,

@@ -29,6 +29,11 @@ export async function generateMetadata({
   });
 
   const siteUrl = "https://eriks.design";
+  const previewImage = post.previewImage && {
+    ...post.previewImage,
+    width: 1200,
+    height: 630,
+  };
 
   return {
     title: post.title,
@@ -42,7 +47,7 @@ export async function generateMetadata({
       authors: ["Erik Nilsson"],
       url: `${siteUrl}/posts/${slug}`,
       images: [
-        {
+        previewImage ?? {
           url: `/posts/${slug}/opengraph-image`,
           width: 1200,
           height: 630,
@@ -55,7 +60,7 @@ export async function generateMetadata({
       title: post.title,
       description: `${formattedDate} · ${post.readTime} min`,
       creator: "@flowstated",
-      images: [`/posts/${slug}/opengraph-image`],
+      images: [previewImage ?? `/posts/${slug}/opengraph-image`],
     },
   };
 }

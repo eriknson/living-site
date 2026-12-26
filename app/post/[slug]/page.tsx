@@ -28,6 +28,9 @@ export async function generateMetadata({
     month: "long",
     day: "numeric",
   });
+  const previewImages = post.previewImage && {
+    images: [{ ...post.previewImage, width: 1200, height: 630 }],
+  };
 
   return {
     title: post.title,
@@ -38,12 +41,14 @@ export async function generateMetadata({
       type: "article",
       publishedTime: post.publishedAt,
       authors: ["Erik Nilsson"],
+      ...previewImages,
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: `${formattedDate} · ${post.readTime} min`,
       creator: "@flowstated",
+      ...previewImages,
     },
   };
 }
