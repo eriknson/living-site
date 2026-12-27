@@ -1,7 +1,7 @@
 ---
 title: "Dear Computer"
 slug: "dear-computer"
-publishedAt: "2026-12-24"
+publishedAt: "2026-12-26"
 status: "published"
 description: "They showed us the mouse in 1968, and in 2022 we all went back to typing. Almost every AI product defaults to being a chat, even though there are more efficient ways to show what you mean at a much higher resolution."
 previewImage:
